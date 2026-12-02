@@ -1,0 +1,305 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background-color: #142b43;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar h2 {
+    color: white;
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* HOME PAGE BANNER */
+
+.hero {
+    min-height: 500px;
+    background: linear-gradient(
+        120deg,
+        #071b33,
+        #123f63,
+        #087e8b
+    );
+
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tagline {
+    color: #54e6e1;
+    font-size: 14px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #54e6e1;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 1.8;
+    color: #dceaf3;
+    max-width: 600px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    background: #54e6e1;
+    color: #071b33;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+    background-color: #f1f7fb;
+    padding: 80px 8%;
+}
+
+.about-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.section-tag {
+    color: #078b99;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.about-section h2 {
+    color: #102e4a;
+    font-size: 36px;
+    margin-bottom: 25px;
+}
+
+.about-section h3 {
+    color: #087e8b;
+    font-size: 23px;
+    margin-top: 35px;
+}
+
+.about-section p {
+    color: #455a6b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.about-intro {
+    font-size: 19px !important;
+}
+
+.features {
+    padding-left: 25px;
+}
+
+.features li {
+    color: #455a6b;
+    font-size: 17px;
+    line-height: 2;
+}
+
+/* BINARY FISSION SECTION */
+
+.binary-section {
+    background: #ffffff;
+    padding: 80px 8%;
+}
+
+.binary-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.binary-section h2 {
+    color: #102e4a;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.binary-section h3 {
+    color: #087e8b;
+    font-size: 23px;
+    margin-top: 35px;
+}
+
+.binary-section p {
+    color: #455a6b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.binary-intro {
+    font-size: 19px !important;
+}
+
+.diagram {
+    margin-top: 40px;
+    padding: 25px;
+    background: #f1f7fb;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.diagram img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.image-caption {
+    font-size: 14px !important;
+    font-style: italic;
+}
+
+/* MULTIPLE FISSION SECTION */
+
+.multiple-section {
+    background: #f1f7fb;
+    padding: 80px 8%;
+}
+
+.multiple-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.multiple-section h2 {
+    color: #102e4a;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.multiple-section h3 {
+    color: #087e8b;
+    font-size: 23px;
+    margin-top: 35px;
+}
+
+.multiple-section p {
+    color: #455a6b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.multiple-intro {
+    font-size: 19px !important;
+}
+
+.multiple-diagram {
+    margin-top: 40px;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.multiple-diagram img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* BUDDING SECTION */
+
+.budding-section {
+    background: #ffffff;
+    padding: 80px 8%;
+}
+
+.budding-content {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.budding-section h2 {
+    color: #102e4a;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.budding-section h3 {
+    color: #087e8b;
+    font-size: 25px;
+    margin-top: 30px;
+}
+
+.budding-section p {
+    color: #455a6b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.budding-intro {
+    font-size: 19px !important;
+}
+
+.budding-example {
+    background: #f1f7fb;
+    padding: 30px;
+    margin-top: 35px;
+    border-radius: 15px;
+}
+
+.budding-image {
+    text-align: center;
+    margin-top: 25px;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+}
+
+.budding-image img {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 10px;
+}
+
+.budding-image p {
+    font-size: 14px;
+    font-style: italic;
+}
